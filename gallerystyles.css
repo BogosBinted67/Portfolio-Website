@@ -12,8 +12,7 @@ header
     left: 0%;
 }
 
-.nav-links
-{
+.nav-links {
     list-style-type: none;
     margin: 0%;
     padding: 0%;
@@ -21,9 +20,6 @@ header
     gap: 5rem;
     justify-content: center;
     align-items: center;
-    position: sticky;
-    top:0;
-    z-index: 10;
 }
 #insomniac-box
 {
@@ -31,7 +27,6 @@ header
      height:30rem;
      margin: 0;
      background-color: rgb(75, 201, 194);
-     position: relative;
      display: flex;
      justify-content: center;
      align-items: center;
@@ -44,7 +39,6 @@ header
     width: 20rem;
      height:30rem;
      background-color: rgb(255, 174, 67);
-     position: relative;
      display: flex;
      justify-content: center;
      align-items: center;
@@ -54,10 +48,9 @@ header
 }
 #vector-box
 {
-    width: 20rem;
+     width: 20rem;
      height:30rem;
      background-color: rgb(255, 75, 99);
-     position: relative;
      display: flex;
      justify-content: center;
      align-items: center;
@@ -70,7 +63,7 @@ header
     width: 20rem;
      height:30rem;
      background-color: rgb(32, 184, 255);
-     position: relative;
+  
      display: flex;
      justify-content: center;
      align-items: center;
@@ -83,7 +76,7 @@ header
   width: 20rem;
      height:30rem;
      background-color: rgb(255, 62, 245);
-     position: relative;
+
      display: flex;
      justify-content: center;
      align-items: center;

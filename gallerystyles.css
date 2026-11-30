@@ -6,7 +6,7 @@ header
 .logo
 {
     padding:  1rem;
-    margin: 50;
+    
     position: sticky;
     top: 0;
     left: 0%;
@@ -28,7 +28,7 @@ header
 #insomniac-box
 {
      width: 20rem;
-     height:30rem;
+     height:auto;
      margin: 0;
      background-color: rgb(75, 201, 194);
      position: absolute;

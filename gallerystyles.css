@@ -123,6 +123,7 @@ h2
     position: relative;
     max-width: 48rem;
     /*margin: 0 auto; */
+    width: auto;
     display: flex;
 
 }

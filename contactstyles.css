@@ -1,15 +1,12 @@
-
-.logo
-{
-    padding:  1rem;
+.logo {
+    padding: 1rem;
     position: relative;
     top: 0%;
     left: 0%;
 }
 
 
-.nav-links
-{
+.nav-links {
     list-style-type: none;
     margin: 0%;
     padding: 0%;
@@ -18,23 +15,30 @@
     justify-content: center;
     align-items: center;
 }
-.social-media h2
-{
+
+.social-media h2 {
     display: flex;
     row-gap: 1rem;
     position: relative;
-    left: 75rem;
-    top: 5rem;
+  
 }
 
-.link-tree
-{
+.link-tree {
     list-style-type: none;
     display: flex;
     flex-direction: column;
     row-gap: 1rem;
     position: relative;
-    left: 80rem;
-    top: 10rem;
+    margin: 0 auto;
     
+
+}
+
+.contact-list {
+    display: flex;
+    flex: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20rem;
+    margin: 10rem auto;
 }

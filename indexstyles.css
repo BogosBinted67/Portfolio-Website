@@ -1,18 +1,23 @@
 
 .logo
 {
-    padding:  1rem;
-    position: relative;
+
     top: 0%;
     left: 0%;
 }
+.navigation-contain
+{
+    border: 0.25rem solid black;
+    display: flex;
+    flex: row;
+    justify-content: center;
+    align-items: center;
+    width: auto;
 
-
+}
 .nav-links
 {
     list-style-type: none;
-    margin: 0%;
-    padding: 0%;
     display: flex;
     gap: 5rem;
     justify-content: center;
@@ -26,6 +31,11 @@
 .highlight_contain
 {
     padding: 2rem;
+    display: flex;
+    flex: row;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
     
 }
 .slider-wrapper

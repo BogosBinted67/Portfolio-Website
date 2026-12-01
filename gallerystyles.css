@@ -1,21 +1,22 @@
 
-header
-{
-    display: block;
-}
 .logo
 {
-    padding:  1rem;
-    
-    position: sticky;
-    top: 0;
+    top: 0%;
     left: 0%;
 }
+.navigation-contain
+{
+    border: 0.25rem solid black;
+    display: flex;
+    flex: row;
+    justify-content: center;
+    align-items: center;
+    width: auto;
 
-.nav-links {
+}
+.nav-links
+{
     list-style-type: none;
-    margin: 0%;
-    padding: 0%;
     display: flex;
     gap: 5rem;
     justify-content: center;
@@ -99,8 +100,6 @@ h2
     color: black;
 }
 
-
-
 .insomniac-contain, .photo-contain, .vector-contain,.PS-contain, .illust-contain
 {
     padding: 2rem;
@@ -115,10 +114,24 @@ h2
 {
     position: relative;
     max-width: 48rem;
-    /*margin: 0 auto; */
+    margin: 0 auto;
     width: auto;
     display: flex;
 
+}
+@media only screen and (max-width: 600px) 
+{
+    .slider-wrapper
+    {
+        position: relative;
+        /*margin: 0 auto; */
+        width: auto;
+        display: flex;
+    }
+    .slider
+    {
+        overflow-x: scroll;
+    }
 }
 .slider
 {

@@ -170,13 +170,11 @@ h2 {
     .vector-contain,
     .PS-contain,
     .illust-contain {
-        width: 100%;
+        width: 95vh;
+        height: auto;
     }
 
     slider img {
-        flex: 1 0 auto;
-        scroll-snap-align: start;
-        object-fit: cover;
         width: 95vh;
         height: auto;
     }

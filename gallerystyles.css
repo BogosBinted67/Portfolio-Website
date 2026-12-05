@@ -110,6 +110,7 @@ h2 {
     justify-content: center;
     gap: 1rem;
     align-items: center;
+    flex: 0 0 100%;
 
 }
 
@@ -134,7 +135,7 @@ h2 {
 }
 
 .slider img {
-    flex: 1 0 auto;
+    flex: 1 0 100%;
     scroll-snap-align: start;
     object-fit: cover;
     height: auto;

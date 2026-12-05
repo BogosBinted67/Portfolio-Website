@@ -10,7 +10,7 @@
     flex: row;
     justify-content: center;
     align-items: center;
-    width: auto;
+    margin: 0 auto;
 
 }
 .nav-links

@@ -9,8 +9,8 @@
     flex: row;
     justify-content: center;
     align-items: center;
+    margin: 0 auto;
     width: auto;
-
 }
 
 .nav-links {
@@ -90,7 +90,7 @@ h2 {
     margin: 0;
     padding: 0;
     color: black;
-    
+
 }
 
 #photo-box h2,
@@ -163,15 +163,14 @@ h2 {
     opacity: 1;
 }
 
-@media only screen and (max-width:600px) {
+@media only screen and (max-width: 768px) {
 
-  .insomniac-contain,
-.photo-contain,
-.vector-contain,
-.PS-contain,
-.illust-contain {
-     max-width:  95%;
-     display: flex;
-     flex-direction: column;
-  }
+    .insomniac-contain,
+    .photo-contain,
+    .vector-contain,
+    .PS-contain,
+    .illust-contain {
+        max-width: 96rem;
+        display: flex;
+    }
 }

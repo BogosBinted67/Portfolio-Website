@@ -169,5 +169,7 @@ h2 {
   .slider-wrapper
   {
      max-width:  96rem;
+     display: flex;
+     flex-direction: column;
   }
 }

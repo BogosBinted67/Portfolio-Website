@@ -135,7 +135,7 @@ h2 {
 }
 
 .slider img {
-    flex: 1 0 100%;
+    flex: 1 0 auto;
     scroll-snap-align: start;
     object-fit: cover;
 }
@@ -170,7 +170,25 @@ h2 {
     .vector-contain,
     .PS-contain,
     .illust-contain {
-        max-width: 96rem;
+        max-width: 32rem;
         display: flex;
+        justify-content: center;
+    }
+    .slider-wrapper
+    {
+        max-width: 32rem;
+    }
+
+    #insomniac-box,
+    #photo-box,
+    #vector-box,
+    #PS-box,
+    #illust-box {
+         width: 10rem;
+        height: 20rem;
+    }
+
+    .nav-links {
+        gap: 2rem;
     }
 }

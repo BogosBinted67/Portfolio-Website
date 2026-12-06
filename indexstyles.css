@@ -56,8 +56,10 @@
 
 .slider img
 {
-    flex: 1 0 100%;
+    flex: 1 0 auto;
     scroll-snap-align: start;
+    width: auto;
+    height: auto;
     object-fit: cover;
 }
 .slider-nav

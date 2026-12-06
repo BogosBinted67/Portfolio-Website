@@ -6,6 +6,9 @@
     flex: row;
     justify-content: center;
     align-items: center;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 1rem;
 }
 .nav-links
 {
@@ -84,17 +87,17 @@
 
     .navigation-contain
     {
-        width: auto;
+        padding: 1rem;
     }
 
     .highlight-contain {
         width: 85%;
     }
 
-    .slider-wrapper {
+   /*  .slider-wrapper {
 
        
-    }
+    } */
 
     .slider-nav a {
         width: .5rem;

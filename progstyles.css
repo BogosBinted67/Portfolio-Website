@@ -1,12 +1,15 @@
 
 .navigation-contain
 {
+    position: relative;
     border: 0.25rem solid black;
     display: flex;
     flex: row;
     justify-content: center;
     align-items: center;
+    width: fit-content;
     margin: 0 auto;
+    padding: 1rem;
 }
 .nav-links
 {

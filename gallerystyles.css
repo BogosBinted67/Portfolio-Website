@@ -1,11 +1,14 @@
 .navigation-contain
 {
-    position: relative;
+       position: relative;
     border: 0.25rem solid black;
     display: flex;
     flex: row;
     justify-content: center;
     align-items: center;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 1rem;
 }
 
 .nav-links {
@@ -91,7 +94,7 @@ h2 {
 .slider {
     display: flex;
     aspect-ratio: 16/9;
-    overflow-x: hidden;
+    overflow-x: auto;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     border-radius: 0.5rem;
@@ -127,6 +130,7 @@ h2 {
 }
 
 .slider-nav a:hover {
+    background-color: #680475;
     opacity: 1;
 }
 

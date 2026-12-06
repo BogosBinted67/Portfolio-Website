@@ -1,17 +1,11 @@
-.logo {
-    top: 0%;
-    left: 0%;
+.navigation-contain
+{
     position: relative;
-}
-
-.navigation-contain {
     border: 0.25rem solid black;
-    
     display: flex;
     flex: row;
     justify-content: center;
     align-items: center;
-    max-width: 32rem;
 }
 
 .nav-links {
@@ -21,8 +15,8 @@
     justify-content: center;
     align-items: center;
 }
-.box
-{
+
+.box {
     width: 20rem;
     height: 30rem;
     margin: 0;
@@ -69,7 +63,7 @@ h2 {
     margin: 0;
     padding: 0;
     color: black;
-    
+
 }
 
 .insomniac-contain,
@@ -97,7 +91,7 @@ h2 {
 .slider {
     display: flex;
     aspect-ratio: 16/9;
-    overflow-x: auto;
+    overflow-x: hidden;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     border-radius: 0.5rem;
@@ -105,7 +99,7 @@ h2 {
 }
 
 .slider img {
-    
+
     flex: 1 0 auto;
     scroll-snap-align: start;
     width: auto;
@@ -139,10 +133,9 @@ h2 {
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {
-    border: 0.25rem solid black;
-    max-width: 34rem;
-   
-}
+        border: 0.25rem solid black;
+        max-width: 34rem;
+    }
 
     .insomniac-contain,
     .photo-contain,
@@ -154,8 +147,9 @@ h2 {
     }
 
     .slider-wrapper {
-        max-width: 34rem;
+        max-width: 24rem;
         height: 24rem;
+
     }
 
     #insomniac-box,
@@ -163,8 +157,8 @@ h2 {
     #vector-box,
     #PS-box,
     #illust-box {
-        width: 10rem;
-        height: 20rem;
+        width: 15rem;
+        height: 25rem;
     }
 
     .slider-nav a {

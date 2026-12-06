@@ -1,17 +1,12 @@
-.logo
-{
-    top: 0%;
-    left: 0%;
-}
+
 .navigation-contain
 {
+    position: relative;
     border: 0.25rem solid black;
     display: flex;
     flex: row;
     justify-content: center;
     align-items: center;
-    margin: 0 auto;
-
 }
 .nav-links
 {
@@ -48,4 +43,11 @@
     align-items: center;
     gap: 20rem;
     margin: 10rem auto;
+}
+@media only screen and (max-width: 768px) {
+
+    .navigation-contain
+    {
+        width: auto;
+    }
 }

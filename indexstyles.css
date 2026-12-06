@@ -33,8 +33,9 @@
     display: flex;
     flex: row;
     justify-content: center;
-    gap: 1rem;
     align-items: center;
+    gap: 1rem;
+    
     
 }
 .slider-wrapper
@@ -84,4 +85,25 @@
 .slider-nav a:hover
 {
     opacity: 1;
+}
+@media only screen and (max-width: 768px) {
+
+    .highlight-contain {
+        
+    }
+
+    .slider-wrapper {
+        max-width: 34rem;
+        height: 24rem;
+    }
+
+    .slider-nav a {
+        width: .5rem;
+        height: .5rem;
+    }
+    .nav-links {
+        gap: 2rem;
+    }
+
+    
 }

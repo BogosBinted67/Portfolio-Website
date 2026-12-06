@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang = "en">
+<html lang="en">
 <meta name="viewport" content="width=device-width">
+
 <head>
     <title>Austin Kenchanh Legacy Work | Home</title>
     <link rel="stylesheet" href="indexstyles.css">
 </head>
 
-<div class = "navigation-contain">
+<div class="navigation-contain">
     <a class="logo" href="index.html" aria-current="page">
         <img src="images/catlogo.png" alt="Austin Kenchanh logo" width="128" height="128">
     </a>
@@ -19,25 +20,27 @@
             <li> <a href="about.html">About</a> </li>
             <li> <a href="contact.html">Contact</a> </li>
         </ul>
-    </nav>  
+    </nav>
 </div>
 
-    <br>
-    <body>
-        <section class="highlight-contain">
+<br>
+
+<body>
+    <section class="highlight-contain">
         <div class="slider-wrapper">
             <div class="slider">
                 <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
                     alt="An illustration of the front-side of a woman" />
                 <img id="highlight-slide-2" src="images/portfolio-renamed/photo-2.jpg"
-                    alt= "A photo of a Woman doing a heart pose" />
+                    alt="A photo of a Woman doing a heart pose" />
                 <img id="highlight-slide-3" src="images/portfolio-renamed/gd_ablum_front.jpg"
                     alt="A graphic ablum cover" />
                 <img id="highlight-slide-4" src="images/portfolio-renamed/illust-5.png"
                     alt="An illustration of two warriors fighting for the fate of the universe" />
                 <img id="highlight-slide-5" src="images/portfolio-renamed/illust-3.png"
                     alt="An illustration of a plumber in a unknown world" />
-                <img id="highlight-slide-6" src="images/portfolio-renamed/vector-4.jpg" alt="Vector art of a Dark Sun" />
+                <img id="highlight-slide-6" src="images/portfolio-renamed/vector-4.jpg"
+                    alt="Vector art of a Dark Sun" />
                 <img id="highlight-slide-7" src="images/portfolio-renamed/photo-3.jpg"
                     alt="A product photo of popcorn " />
 
@@ -60,10 +63,10 @@
     <dialog id="warning-dialog">
         <form>
             <h2>
-             Content Warning:    
+                Content Warning:
             </h2>
             <pre>
-                
+
                 Content in this website may contain art 
                 depicting graphical violence 
                 or implications self-harm or suicide. 
@@ -72,21 +75,21 @@
         </form>
     </dialog>
 
-    </body>
+</body>
 
 
 
-    
-    
-    <script>
-        const dialog = document.getElementById("warning-dialog")
-        const dismiss = sessionStorage.getItem("dismiss")
-        if (!dismiss)
+
+
+<script>
+    const dialog = document.getElementById("warning-dialog")
+    const dismiss = sessionStorage.getItem("dismiss")
+    if (!dismiss)
         dialog.showModal()
-        function CloseLoginButton()
-        {
-            dialog.close()
-            sessionStorage.setItem("dismiss", true)
-        }
-    </script>
+    function CloseLoginButton() {
+        dialog.close()
+        sessionStorage.setItem("dismiss", true)
+    }
+</script>
+
 </html>

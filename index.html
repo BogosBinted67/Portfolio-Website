@@ -34,15 +34,16 @@
                 <img id="highlight-slide-2" src="images/portfolio-renamed/photo-2.jpg"
                     alt="A photo of a Woman doing a heart pose" width="2600" height="1744" />
                 <img id="highlight-slide-3" src="images/portfolio-renamed/gd_ablum_front.jpg"
-                    alt="A graphic ablum cover" width="2400" height="1700"/>
+                    alt="A graphic ablum cover" width="2400" height="1700" />
                 <img id="highlight-slide-4" src="images/portfolio-renamed/illust-5.png"
-                    alt="An illustration of two warriors fighting for the fate of the universe" width="3840" height="2160"/>
+                    alt="An illustration of two warriors fighting for the fate of the universe" width="3840"
+                    height="2160" />
                 <img id="highlight-slide-5" src="images/portfolio-renamed/illust-3.png"
                     alt="An illustration of a plumber in a unknown world" width="3840" height="2160" />
-                <img id="highlight-slide-6" src="images/portfolio-renamed/vector-4.jpg"
-                    alt="Vector art of a Dark Sun" width="3000" height="3000" />
-                <img id="highlight-slide-7" src="images/portfolio-renamed/photo-3.jpg"
-                    alt="A product photo of popcorn "width="2600" height="1733" />
+                <img id="highlight-slide-6" src="images/portfolio-renamed/vector-4.jpg" alt="Vector art of a Dark Sun"
+                    width="3000" height="3000" />
+                <img id="highlight-slide-7" src="images/portfolio-renamed/photo-3.jpg" alt="A product photo of popcorn "
+                    width="2600" height="1733" />
 
             </div>
             <div class="slider-nav">
@@ -62,25 +63,25 @@
 
     <dialog id="warning-dialog">
         <form>
-            <h2>
-                Content Warning:
-            </h2>
-            <pre>
-
-                Content in this website may contain art 
-                depicting graphical violence 
-                or implications self-harm or suicide. 
-                <button type = "button" onclick="CloseLoginButton()">Proceed</button>
+            <div class="warning-head">
+                <h1>
+                    Content Warning
+                </h1>
+            </div>
+            <div class="message">
+                <pre>
+Content in this website may contain art 
+depicting graphical violence 
+or implications self-harm or suicide. 
             </pre>
+            </div>
+            <div class="button">
+                <button type="button" onclick="CloseLoginButton()">Proceed</button>
+            </div>
+            </div>
         </form>
     </dialog>
-
 </body>
-
-
-
-
-
 <script>
     const dialog = document.getElementById("warning-dialog")
     const dismiss = sessionStorage.getItem("dismiss")

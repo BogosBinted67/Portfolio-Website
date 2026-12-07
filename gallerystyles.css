@@ -8,17 +8,15 @@
     width: fit-content;
     margin: 0 auto;
     padding: 1rem;
-    box-sizing: border-box;
+
 }
 
 .nav-links {
     list-style-type: none;
     display: flex;
-    flex-direction: row;
+    gap: 5rem;
     justify-content: center;
     align-items: center;
-    margin: 0 auto;
-    gap: 5rem;
 }
 
 .box {
@@ -150,10 +148,8 @@ h2 {
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {
-        border: 0.25rem solid black;
         max-width: 24rem;
         flex-wrap: wrap;
-        align-items: center;
     }
 
     .nav-links {
@@ -161,7 +157,7 @@ h2 {
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
-        
+        gap: 1rem;
     }
 
     .insomniac-contain,
@@ -176,19 +172,18 @@ h2 {
         max-width: 22rem;
         height: 20rem;
     }
+
     .insomniac-contain .slider-nav {
         flex-wrap: wrap;
         gap: .5rem;
     }
+
     .insomniac-contain .slider-nav a {
-    width: 0.5rem;
-    height: 0.5rem;
+        width: 0.5rem;
+        height: 0.5rem;
     }
-    #insomniac-box,
-    #photo-box,
-    #vector-box,
-    #PS-box,
-    #illust-box {
+
+    .box {
         width: 22rem;
         height: 10rem;
     }
@@ -198,9 +193,6 @@ h2 {
         height: .5rem;
     }
 
-    .nav-links {
-        gap: 1rem;
-    }
 
     h2 {
         font-size: 2.5rem;
@@ -213,3 +205,13 @@ h2 {
         font-size: 1.5rem;
     }
 }
+    @media only screen and (max-width: 320px) {
+        .box {
+            width: 18rem;
+            height: 10rem;
+        }
+        .slider-wrapper {
+            max-width: 18rem;
+            height: 14rem;
+        }
+    }

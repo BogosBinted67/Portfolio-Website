@@ -2,7 +2,6 @@
     position: relative;
     border: 0.25rem solid black;
     display: flex;
-    flex: row;
     justify-content: center;
     align-items: center;
     width: fit-content;
@@ -105,28 +104,32 @@
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {
-        width: auto;
-        height: auto;
-        padding: 1rem;
+        max-width: 24rem;
+        flex-wrap: wrap;
+        align-items: center;
     }
 
     /*  .highlight-contain {
         width: 85%;
     } */
 
-    /*  .slider-wrapper {
-
-       
-    } */
-
-    .slider-nav a {
-        width: .5rem;
-        height: .5rem;
+    .slider-wrapper {
+        max-width: 22rem;
+        height: 20rem;
     }
 
     .nav-links {
-        gap: 2rem;
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}
+    @media only screen and (max-width: 320px) {
+        .slider-wrapper {
+            max-width: 18rem;
+            height: 14rem;
+        }
     }
 
-
-}

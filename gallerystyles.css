@@ -87,10 +87,10 @@ h2 {
 
 .slider-wrapper {
     position: relative;
-    max-width: 48rem;
-    display: flex;
     width: auto;
     height: auto;
+    max-width: 48rem;
+    display: flex;
 
 }
 
@@ -141,7 +141,7 @@ h2 {
     opacity: 1;
 }
 
-@media only screen and (max-width: 768px) {
+@media only screen and (max-width: 768px){
 
     .navigation-contain {
         border: 0.25rem solid black;
@@ -154,9 +154,7 @@ h2 {
     .vector-contain,
     .PS-contain,
     .illust-contain {
-        width: auto;
-        height: auto;
-        margin: 0 auto;
+        flex-direction: column;
     }
 
     .slider-wrapper {

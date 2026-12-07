@@ -20,36 +20,49 @@
     align-items: center;
     
 }
+.contact{
+    padding: 5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20rem;
+    margin: 0 auto;
+    
+}
+.email-form{
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
+    border-radius: 5%;
+    padding: 2rem;
+}
 
+.social-media
+{
+    display: flex;
+    flex-direction: column;
+}
 .social-media h2 {
     display: flex;
     row-gap: 1rem;
     position: relative;
-  
 }
 
 .link-tree {
     list-style-type: none;
-    display: flex;
-    flex-direction: column;
     row-gap: 1rem;
     position: relative;
     margin: 0 auto;
-
 }
 
-.contact-list {
-    display: flex;
-    flex: row;
-    justify-content: center;
-    align-items: center;
-    gap: 20rem;
-    margin: 10rem auto;
-}
+
 @media only screen and (max-width: 768px) {
 
     .navigation-contain
     {
+        
         width: auto;
+    }
+    .contact{
+        flex-direction: column;
     }
 }

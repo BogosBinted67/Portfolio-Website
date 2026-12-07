@@ -4,7 +4,7 @@
     border: 0.25rem solid black;
     display: flex;
     flex: row;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
     width: fit-content;
     margin: 0 auto;
@@ -35,19 +35,15 @@
 #insomniac-box {
     background-color: rgb(75, 201, 194);
 }
-
 #photo-box {
     background-color: rgb(255, 174, 67);
 }
-
 #vector-box {
     background-color: rgb(255, 75, 99);
 }
-
 #PS-box {
     background-color: rgb(32, 184, 255);
 }
-
 #illust-box {
     background-color: rgb(255, 62, 245);
 }
@@ -143,7 +139,7 @@ h2 {
 
     .navigation-contain {
         border: 0.25rem solid black;
-        max-width: 34rem;
+        max-width: 24rem;
     }
 
     .insomniac-contain,
@@ -152,8 +148,8 @@ h2 {
     .PS-contain,
     .illust-contain {
         flex-direction: column;
-        width: auto;
-        height: auto;
+        /* width: auto;
+        height: auto; */
     }
 
     .slider-wrapper {

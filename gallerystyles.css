@@ -88,8 +88,6 @@ h2 {
 
 .slider-wrapper {
     position: relative;
-    width: 100%;
-    height: auto;
     max-width: 48rem;
     display: flex;
 
@@ -98,6 +96,7 @@ h2 {
 .slider {
     display: flex;
     aspect-ratio: 16/9;
+    width: 100%;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
@@ -112,10 +111,11 @@ h2 {
 } */
 .slider img {
 
-    flex: 1 0 auto;
+    flex: 1 0 100%;
     scroll-snap-align: start;
-    width: auto;
+    width: 100%;
     height: auto;
+    min-width: 0%;
     object-fit: cover;
 }
 

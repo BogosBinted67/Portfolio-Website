@@ -1,5 +1,4 @@
-.navigation-contain
-{
+.navigation-contain {
     position: relative;
     border: 0.25rem solid black;
     display: flex;
@@ -11,15 +10,15 @@
     padding: 1rem;
     box-sizing: border-box;
 }
-body{
-    overflow-x: hidden;
-}
+
 .nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    flex-direction: row;
     justify-content: center;
     align-items: center;
+    margin: 0 auto;
+    gap: 2rem;
 }
 
 .box {
@@ -33,21 +32,25 @@ body{
     border-radius: 5%;
     flex-shrink: 0;
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
-    
+
 }
 
 #insomniac-box {
     background-color: rgb(75, 201, 194);
 }
+
 #photo-box {
     background-color: rgb(255, 174, 67);
 }
+
 #vector-box {
     background-color: rgb(255, 75, 99);
 }
+
 #PS-box {
     background-color: rgb(32, 184, 255);
 }
+
 #illust-box {
     background-color: rgb(255, 62, 245);
 }
@@ -104,6 +107,7 @@ h2 {
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 
 }
+
 /* .slider::-webkit-scrollbar
 {
     display: none;
@@ -127,6 +131,8 @@ h2 {
     z-index: 1;
 }
 
+
+
 .slider-nav a {
     width: 0.5rem;
     height: 0.5rem;
@@ -141,12 +147,21 @@ h2 {
     opacity: 1;
 }
 
-@media only screen and (max-width: 768px){
+@media only screen and (max-width: 768px) {
 
     .navigation-contain {
         border: 0.25rem solid black;
         max-width: 24rem;
-        
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .nav-links {
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        te
     }
 
     .insomniac-contain,
@@ -158,17 +173,24 @@ h2 {
     }
 
     .slider-wrapper {
-        max-width: 24rem;
-        height: 24rem;
+        max-width: 22rem;
+        height: 20rem;
     }
-
+    .insomniac-contain .slider-nav {
+        flex-wrap: wrap;
+        gap: .5rem;
+    }
+    .insomniac-contain .slider-nav a {
+    width: 0.5rem;
+    height: 0.5rem;
+    }
     #insomniac-box,
     #photo-box,
     #vector-box,
     #PS-box,
     #illust-box {
-        width: 15rem;
-        height: 25rem;
+        width: 22rem;
+        height: 10rem;
     }
 
     .slider-nav a {
@@ -177,7 +199,7 @@ h2 {
     }
 
     .nav-links {
-        gap: 2rem;
+        gap: 1rem;
     }
 
     h2 {
@@ -191,4 +213,3 @@ h2 {
         font-size: 1.5rem;
     }
 }
-

@@ -28,12 +28,14 @@
     align-items: center;
     gap: 1rem;
     
+    
 }
 .slider-wrapper {
     position: relative;
     max-width: 48rem;
     display: flex;
     margin: 0 auto;
+    min-width: 0;
 }
 
 .slider {
@@ -43,7 +45,7 @@
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     border-radius: 0.5rem;
-    box-shadow: 0 1.5rem, 3rem, -0.75rem hsla(0, 0%, 0%, 100%);
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
 
 .slider img {

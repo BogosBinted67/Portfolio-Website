@@ -8,6 +8,7 @@ body
 
 }
 .navigation-contain {
+    background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;
@@ -51,7 +52,7 @@ body
 }
 
 .p1-link,
-label {
+.p2-link {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -90,7 +91,7 @@ label {
     }
 
    .p1-link,
-    label {
+    .p2-link {
 
         padding-left: 0%;
         padding: 0%;
@@ -99,5 +100,10 @@ label {
 }
 
 @media only screen and (max-width: 320px) {
-    
+    .video-wrapper {
+        width: 100%;
+        max-width: 18rem;
+        height: 14rem;
+    }
+
 }

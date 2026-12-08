@@ -1,10 +1,8 @@
 body
 {
-
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-   
     margin: 0 auto;
 
 }

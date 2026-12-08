@@ -11,7 +11,7 @@
     <a class="logo" href="index.html" aria-current="page">
         <img src="images/catlogo.png" alt="Austin Kenchanh logo" width="128" height="128">
     </a>
-    <nav  aria-label="Navigation Bar">
+    <nav aria-label="Navigation Bar">
         <ul class="nav-links">
             <li> <a href="index.html" aria-current="page">Home</a> </li>
             <li> <a href="gallery.html">Gallery</a> </li>
@@ -60,7 +60,11 @@
             </div>
         </div>
     </section>
-
+    <div class="popup-gallery">
+        <span>&times;</span>
+        <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
+            alt="An illustration of the front-side of a woman" width="3840" height="2160" />
+    </div>
     <dialog id="warning-dialog">
         <form>
             <div class="warning-head">
@@ -90,6 +94,18 @@ or implications self-harm or suicide.
     function CloseLoginButton() {
         dialog.close()
         sessionStorage.setItem("dismiss", true)
+    }
+</script>
+
+<script>
+    document.querySelectorAll(".slider img").forEach(image => {
+        image.onclick = () => {
+            document.querySelector(".popup-gallery").style.display = 'block';
+            document.querySelector(".popup-gallery img").src = image.getAttribute('src');
+        }
+    })
+    document.querySelector(".popup-gallery span").onclick = () => {
+        document.querySelector(".popup-gallery").style.display = 'none';
     }
 </script>
 

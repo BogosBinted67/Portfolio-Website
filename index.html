@@ -25,8 +25,8 @@
 
 <br>
 
-<body>  
-    
+<body>
+
     <section class="highlight-contain">
         <div class="slider-wrapper">
             <div class="slider">
@@ -67,7 +67,7 @@
         <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
             alt="An illustration of the front-side of a woman" width="3840" height="2160" />
     </div>
-    
+
     <dialog id="warning-dialog">
         <form>
             <div class="warning-head">
@@ -76,11 +76,12 @@
                 </h1>
             </div>
             <div class="message">
-                <pre>
-Content in this website may contain art 
-depicting graphical violence 
-or implications self-harm or suicide. 
-            </pre>
+                <p><span>
+                        Content in this website may contain art
+                        depicting graphical violence
+                        or implications self-harm or suicide.
+                    </span>
+                </p>
             </div>
             <div class="button">
                 <button type="button" onclick="CloseLoginButton()">Proceed</button>
@@ -88,7 +89,7 @@ or implications self-harm or suicide.
             </div>
         </form>
     </dialog>
-  
+
 </body>
 <script>
     const dialog = document.getElementById("warning-dialog")
@@ -106,6 +107,7 @@ or implications self-harm or suicide.
         image.onclick = () => {
             document.querySelector(".popup-gallery").style.display = 'block';
             document.querySelector(".popup-gallery img").src = image.getAttribute('src');
+            document.querySelector(".popup-gallery img").alt = image.getAttribute('alt');
         }
     })
     document.querySelector(".popup-gallery span").onclick = () => {

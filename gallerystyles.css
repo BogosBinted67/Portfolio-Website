@@ -1,4 +1,14 @@
+body
+{
+
+    height: 100vh;
+    background-image: url(images/textboxBG.svg);
+    background-size: 10%;
+    margin: 0 auto;
+
+}
 .navigation-contain {
+    background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;
@@ -63,7 +73,8 @@ h2 {
 #photo-box h2,
 #vector-box h2,
 #PS-box h2,
-#illust-box h2 {
+#illust-box h2, 
+#vid-box h2{
     font-size: 3rem;
     margin: 0;
     padding: 0;
@@ -75,7 +86,8 @@ h2 {
 .photo-contain,
 .vector-contain,
 .PS-contain,
-.illust-contain {
+.illust-contain,
+.video-contain {
     padding: 2rem;
     display: flex;
     flex-direction: row;
@@ -86,14 +98,15 @@ h2 {
     box-sizing: border-box;
 }
 
-.slider-wrapper {
+.slider-wrapper,.video-wrapper {
     position: relative;
+    width: 100%;
     max-width: 48rem;
     display: flex;
 
 }
 
-.slider {
+.slider,.video {
     display: flex;
     aspect-ratio: 16/9;
     width: 100%;
@@ -109,7 +122,7 @@ h2 {
 {
     display: none;
 } */
-.slider img {
+.slider img,.video iframe {
 
     flex: 1 0 100%;
     scroll-snap-align: start;
@@ -179,6 +192,9 @@ h2 {
     cursor: pointer;
 }
 
+
+
+
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {
@@ -198,11 +214,12 @@ h2 {
     .photo-contain,
     .vector-contain,
     .PS-contain,
-    .illust-contain {
+    .illust-contain,
+    .video-contain {
         flex-direction: column;
     }
 
-    .slider-wrapper {
+    .slider-wrapper,.video-wrapper {
         max-width: 22rem;
         height: 20rem;
     }
@@ -235,7 +252,8 @@ h2 {
     #photo-box h2,
     #vector-box h2,
     #PS-box h2,
-    #illust-box h2 {
+    #illust-box h2, 
+    #vid-box{
         font-size: 1.5rem;
     }
 
@@ -257,7 +275,7 @@ h2 {
         height: 10rem;
     }
 
-    .slider-wrapper {
+    .slider-wrapper, .video-wrapper {
         max-width: 18rem;
         height: 14rem;
     }

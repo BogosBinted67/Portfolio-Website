@@ -1,6 +1,15 @@
+body
+{
 
+    height: 100vh;
+    background-image: url(images/textboxBG.svg);
+    background-size: 10%;
+    margin: 0 auto;
+
+}
 .navigation-contain
 {
+    background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;

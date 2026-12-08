@@ -1,6 +1,16 @@
-
-.navigation-contain
+body
 {
+
+    height: 100vh;
+    background-image: url(images/textboxBG.svg);
+    background-size: 10%;
+    
+    margin: 0 auto;
+
+}
+
+.navigation-contain {
+    background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;
@@ -11,28 +21,37 @@
     margin: 0 auto;
     padding: 1rem;
 }
-.nav-links
-{
+
+.nav-links {
     list-style-type: none;
     display: flex;
     gap: 5rem;
     justify-content: center;
     align-items: center;
-    
+
 }
-.asset
-{
+
+.asset {
     display: flex;
     flex-direction: column;
-    align-items:center;
+    align-items: center;
     justify-content: center;
     margin: 0 auto;
 }
-.asset-link
-{
-   position: relative;
-   margin: 0 auto;
+
+.video {
+    display: flex;
+    flex-direction: column;
+    padding: 2rem;
+    
+    margin: 0 auto;
 }
+
+.asset-link {
+    position: relative;
+    margin: 0 auto;
+}
+
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {

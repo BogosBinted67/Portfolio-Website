@@ -276,6 +276,7 @@ h2 {
     }
 
     .slider-wrapper, .video-wrapper {
+        width: 100%;
         max-width: 18rem;
         height: 14rem;
     }

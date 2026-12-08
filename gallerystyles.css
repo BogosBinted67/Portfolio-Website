@@ -240,8 +240,8 @@ h2 {
 
     .popup-gallery img {
         width: 20rem;
-        height: 10rem;
-        object-fit: cover;
+        height: auto;
+        
     }
 
     .popup-gallery span {
@@ -264,7 +264,7 @@ h2 {
     .popup-gallery img {
         width: 15rem;
         height: auto;
-        object-fit: cover;
+        
     }
 
     .popup-gallery span {

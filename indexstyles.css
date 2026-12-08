@@ -121,12 +121,13 @@
     transform: translate(-50%, -50%);
     width: auto;
     height: 95%;
+    object-fit: cover;
 }
 
 .popup-gallery span {
     position: absolute;
-    top: 1rem;
-    right: 5rem;
+    top: 0;
+    right: 7rem;
     font-size: 5rem;
     color: #cc00ff;
     font-weight: bolder;
@@ -161,17 +162,13 @@
     }
 
     .popup-gallery img {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        transform: translate(-50%, -50%);
         width: 20rem;
         height: 10rem;
         object-fit: cover;
     }
 
     .popup-gallery span {
-        top: 1rem;
+        top: 0;
         right: 1rem;
     }
 }
@@ -180,5 +177,16 @@
     .slider-wrapper {
         max-width: 18rem;
         height: 14rem;
+    }
+
+    .popup-gallery img {
+        width: 15rem;
+        height: 10rem;
+        object-fit: cover;
+    }
+
+    .popup-gallery span {
+        top: 0;
+        right: 1rem;
     }
 }

@@ -1,12 +1,12 @@
 @font-face{
     font-family: "Manga Speak";
-    src: url("fonts/manga_speak.ttf") format("Regular"); 
+    src: url("fonts/manga_speak.ttf") format("truetype"); 
     font-weight: normal;
     font-style: normal;
 }
 @font-face{
     font-family: "Manga Speak Bold";
-    src: url("fonts/manga_speak_bold.ttf") format("Regular"); 
+    src: url("fonts/manga_speak_bold.ttf") format("truetype"); 
     font-weight: normal;
     font-style: normal;
 }

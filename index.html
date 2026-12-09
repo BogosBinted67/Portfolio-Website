@@ -22,6 +22,7 @@
         </ul>
     </nav>
 </div>
+
 <body>
     <section class="highlight-contain">
         <div class="slider-wrapper">
@@ -58,7 +59,13 @@
         </div>
     </section>
 
-
+    <div class="popup-gallery">
+        <span>&times;</span>
+        <div class="image-wrapper">
+            <img id="popup-slide" src="images/portfolio-renamed/amanda-csheet.png"
+                alt="An illustration of the front-side of a woman" width="3840" height="2160">
+        </div>
+    </div>
 
 
     <dialog id="warning-dialog">
@@ -92,13 +99,6 @@
         }
     </script>
 
-    <div class="popup-gallery">
-        <span>&times;</span>
-        <div class="image-wrapper">
-            <img id="popup-slide" src="images/portfolio-renamed/amanda-csheet.png"
-                alt="An illustration of the front-side of a woman" width="3840" height="2160">
-        </div>
-    </div>
     <script>
         document.querySelectorAll(".slider img").forEach(image => {
             image.onclick = () => {

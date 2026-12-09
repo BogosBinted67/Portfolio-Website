@@ -31,20 +31,20 @@
         <div class="slider-wrapper">
             <div class="slider">
                 <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
-                    alt="An illustration of the front-side of a woman" width="3840" height="2160" />
+                    alt="An illustration of the front-side of a woman" width="3840" height="2160">
                 <img id="highlight-slide-2" src="images/portfolio-renamed/photo-2.jpg"
-                    alt="A photo of a Woman doing a heart pose" width="2600" height="1744" />
+                    alt="A photo of a Woman doing a heart pose" width="2600" height="1744">
                 <img id="highlight-slide-3" src="images/portfolio-renamed/gd_ablum_front.jpg"
-                    alt="A graphic ablum cover" width="2400" height="1700" />
+                    alt="A graphic ablum cover" width="2400" height="1700">
                 <img id="highlight-slide-4" src="images/portfolio-renamed/illust-5.png"
                     alt="An illustration of two warriors fighting for the fate of the universe" width="3840"
                     height="2160" />
                 <img id="highlight-slide-5" src="images/portfolio-renamed/illust-3.png"
-                    alt="An illustration of a plumber in a unknown world" width="3840" height="2160" />
+                    alt="An illustration of a plumber in a unknown world" width="3840" height="2160">
                 <img id="highlight-slide-6" src="images/portfolio-renamed/vector-4.jpg" alt="Vector art of a Dark Sun"
-                    width="3000" height="3000" />
+                    width="3000" height="3000">
                 <img id="highlight-slide-7" src="images/portfolio-renamed/photo-3.jpg" alt="A product photo of popcorn "
-                    width="2600" height="1733" />
+                    width="2600" height="1733">
 
             </div>
             <div class="slider-nav">
@@ -89,30 +89,27 @@
             </div>
         </form>
     </dialog>
-
-</body>
-<script>
-    const dialog = document.getElementById("warning-dialog")
-    const dismiss = sessionStorage.getItem("dismiss")
-    if (!dismiss)
-        dialog.showModal()
-    function CloseLoginButton() {
-        dialog.close()
-        sessionStorage.setItem("dismiss", true)
-    }
-</script>
-
-<script>
-    document.querySelectorAll(".slider img").forEach(image => {
-        image.onclick = () => {
-            document.querySelector(".popup-gallery").style.display = 'block';
-            document.querySelector(".popup-gallery img").src = image.getAttribute('src');
-            document.querySelector(".popup-gallery img").alt = image.getAttribute('alt');
+    <script>
+        const dialog = document.getElementById("warning-dialog")
+        const dismiss = sessionStorage.getItem("dismiss")
+        if (!dismiss)
+            dialog.showModal()
+        function CloseLoginButton() {
+            dialog.close()
+            sessionStorage.setItem("dismiss", true)
         }
-    })
-    document.querySelector(".popup-gallery span").onclick = () => {
-        document.querySelector(".popup-gallery").style.display = 'none';
-    }
-</script>
-
+    </script>
+    <script>
+        document.querySelectorAll(".slider img").forEach(image => {
+            image.onclick = () => {
+                document.querySelector(".popup-gallery").style.display = 'block';
+                document.querySelector(".popup-gallery img").src = image.getAttribute('src');
+                document.querySelector(".popup-gallery img").alt = image.getAttribute('alt');
+            }
+        })
+        document.querySelector(".popup-gallery span").onclick = () => {
+            document.querySelector(".popup-gallery").style.display = 'none';
+        }
+    </script>
+</body>
 </html>

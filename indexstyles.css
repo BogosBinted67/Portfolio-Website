@@ -60,6 +60,7 @@ body
     width: auto;
     height: auto;
     object-fit: cover;
+    cursor: pointer;
 }
 
 .slider-nav {
@@ -129,7 +130,7 @@ body
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-     width: auto;
+    width: auto;
     height: 95%;
     object-fit: cover;
 }

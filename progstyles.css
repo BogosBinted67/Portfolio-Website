@@ -100,10 +100,5 @@ body
 }
 
 @media only screen and (max-width: 320px) {
-    .video-wrapper {
-        width: 100%;
-        max-width: 18rem;
-        height: 14rem;
-    }
-
+  
 }

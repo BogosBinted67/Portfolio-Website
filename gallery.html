@@ -138,14 +138,14 @@
         <div class="slider-wrapper">
             <div class="slider">
                 <img id="vector-slide-1" src="images/portfolio-renamed/vector-4.jpg" alt="Vector art of a Dark Sun"
-                    width="3000" height="3000" >
+                    width="3000" height="3000">
                 <img id="vector-slide-2" src="images/portfolio-renamed/vector-2.jpg"
                     alt="Vector art of a awarness poster depicting a hand grabbing onto data" width="1667"
-                    height="1667" >
+                    height="1667">
                 <img id="vector-slide-3" src="images/portfolio-renamed/vector-3.jpg"
                     alt="Vector art of a awarness poster of a person watching you" width="4000" height="3000">
                 <img id="vector-slide-4" src="images/portfolio-renamed/vector-5.jpg" alt="Vector art of a Zebra"
-                    width="3006" height="2400" >
+                    width="3006" height="2400">
                 <img id="vector-slide-5" src="images/portfolio-renamed/vector-1.jpg "
                     alt="Vector art of Aprodiote in the shape of a heart" width="576" height="576">
             </div>
@@ -224,31 +224,34 @@
             <h2>Pizza Panic</h2>
         </div>
         <div class="video-wrapper">
-            <div class="video"> 
+            <div class="video">
                 <iframe width="1337" height="752" src="https://www.youtube.com/embed/77wDbBEohhg?mute=1"
                     title="Pizza Panic" frameborder="0"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> 
-                </div>
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
         </div>
     </section>
+    
     <div class="popup-gallery">
         <span>&times;</span>
-        <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
-            alt="An illustration of the front-side of a woman" width="3840" height="2160">
+        <div class="image-wrapper">
+            <img id="popup-slide" src="images/portfolio-renamed/amanda-csheet.png"
+                alt="An illustration of the front-side of a woman" width="3840" height="2160">
+        </div>
     </div>
     <script>
-    document.querySelectorAll(".slider img").forEach(image => {
-        image.onclick = () => {
-            document.querySelector(".popup-gallery").style.display = 'block';
-            document.querySelector(".popup-gallery img").src = image.getAttribute('src');
-            document.querySelector(".popup-gallery img").alt = image.getAttribute('alt');
+        document.querySelectorAll(".slider img").forEach(image => {
+            image.onclick = () => {
+                document.querySelector(".popup-gallery").style.display = 'block';
+                document.querySelector(".popup-gallery img").src = image.getAttribute('src');
+                document.querySelector(".popup-gallery img").alt = image.getAttribute('alt');
+            }
+        })
+        document.querySelector(".popup-gallery span").onclick = () => {
+            document.querySelector(".popup-gallery").style.display = 'none';
         }
-    })
-    document.querySelector(".popup-gallery span").onclick = () => {
-        document.querySelector(".popup-gallery").style.display = 'none';
-    }
-</script>
+    </script>
 </body>
 
 

@@ -62,11 +62,8 @@
         </div>
     </section>
 
-    <div class="popup-gallery">
-        <span>&times;</span>
-        <img id="highlight-slide-1" src="images/portfolio-renamed/amanda-csheet.png"
-            alt="An illustration of the front-side of a woman" width="3840" height="2160" />
-    </div>
+
+
 
     <dialog id="warning-dialog">
         <form>
@@ -99,6 +96,14 @@
             sessionStorage.setItem("dismiss", true)
         }
     </script>
+
+    <div class="popup-gallery">
+        <span>&times;</span>
+        <div class="image-wrapper">
+            <img id="popup-slide" src="images/portfolio-renamed/amanda-csheet.png"
+                alt="An illustration of the front-side of a woman" width="3840" height="2160">
+        </div>
+    </div>
     <script>
         document.querySelectorAll(".slider img").forEach(image => {
             image.onclick = () => {
@@ -112,4 +117,5 @@
         }
     </script>
 </body>
+
 </html>

@@ -1,5 +1,4 @@
-body
-{
+body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
@@ -7,6 +6,7 @@ body
     margin: 0 auto;
 
 }
+
 .navigation-contain {
     background-color: rgb(255, 255, 255);
     position: relative;
@@ -73,8 +73,8 @@ h2 {
 #photo-box h2,
 #vector-box h2,
 #PS-box h2,
-#illust-box h2, 
-#vid-box h2{
+#illust-box h2,
+#vid-box h2 {
     font-size: 3rem;
     margin: 0;
     padding: 0;
@@ -98,7 +98,8 @@ h2 {
     box-sizing: border-box;
 }
 
-.slider-wrapper,.video-wrapper {
+.slider-wrapper,
+.video-wrapper {
     position: relative;
     width: 100%;
     max-width: 48rem;
@@ -106,7 +107,8 @@ h2 {
 
 }
 
-.slider,.video {
+.slider,
+.video {
     display: flex;
     aspect-ratio: 16/9;
     width: 100%;
@@ -117,14 +119,17 @@ h2 {
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 
 }
+
 /* .slider::-webkit-scrollbar
 {
     display: none;
 } */
- .slider img{
+.slider img {
     cursor: pointer;
- }
-.slider img,.video iframe {
+}
+
+.slider img,
+.video iframe {
 
     flex: 1 0 100%;
     scroll-snap-align: start;
@@ -172,19 +177,22 @@ h2 {
     height: 100%;
     display: none;
 }
-.image-wrapper
-{
+
+.image-wrapper {
     position: absolute;
-    aspect-ratio: 16/9;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    
+
+
 }
+
 .popup-gallery img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    aspect-ratio: 16/9;
+    object-fit: contain;
+
 }
 
 .popup-gallery span {
@@ -225,7 +233,8 @@ h2 {
         flex-direction: column;
     }
 
-    .slider-wrapper,.video-wrapper {
+    .slider-wrapper,
+    .video-wrapper {
         max-width: 22rem;
         height: 20rem;
     }
@@ -258,14 +267,14 @@ h2 {
     #photo-box h2,
     #vector-box h2,
     #PS-box h2,
-    #illust-box h2, 
-    #vid-box{
+    #illust-box h2,
+    #vid-box {
         font-size: 1.5rem;
     }
 
-       .image-wrapper {
+    .image-wrapper {
         width: 25rem;
-        height: 15rem;
+        height: 35rem;
     }
 
 
@@ -281,16 +290,17 @@ h2 {
         height: 10rem;
     }
 
-    .slider-wrapper, .video-wrapper {
+    .slider-wrapper,
+    .video-wrapper {
         width: 100%;
         max-width: 18rem;
         height: 14rem;
     }
-    
+
 
     .image-wrapper {
         width: 20rem;
-        height: 15rem;
+        height: 25rem;
     }
 
 

@@ -44,6 +44,7 @@ body
     margin: 0 auto;
     border: 0.25rem solid black;
     background-color: white;
+    box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
 
 .project-1 p,

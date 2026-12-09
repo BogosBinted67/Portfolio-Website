@@ -37,6 +37,10 @@ body
     align-items: center;
     justify-content: center;
     margin: 0 auto;
+    width: 15rem;
+    height: 10rem;
+    border: 0.25rem solid black;
+    background-color: rgb(255, 255, 255);
 }
 .video-contain {
     padding: 2rem;
@@ -54,16 +58,15 @@ body
     width: 100%;
     max-width: 48rem;
     display: flex;
+    border: 0.25rem solid black;
 
 }
 .video {
    display: flex;
     aspect-ratio: 16/9;
     width: 100%;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
-    border-radius: 0.5rem;
+   /*  border-radius: 0.5rem; */
+   
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
 .video iframe {

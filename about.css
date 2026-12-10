@@ -49,7 +49,11 @@ body {
     text-decoration: none;
     color: inherit;
 }
-
+.about
+{
+    text-decoration: underline wavy .2rem;
+    color: blue;
+}
 .bio-contain {
     display: flex;
     flex-direction: column;

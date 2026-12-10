@@ -44,6 +44,11 @@ body {
     text-decoration: none;
     color: inherit;
 }
+.assets
+{
+    text-decoration: underline wavy .2rem;
+    color: blue;
+}
 
 .asset {
     display: flex;

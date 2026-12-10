@@ -43,7 +43,11 @@ body {
     color: inherit;
 
 }
-
+.programs
+{
+    text-decoration: underline wavy .2rem;
+    color: blue;
+}
 .project-contain {
     padding: 2rem;
 }

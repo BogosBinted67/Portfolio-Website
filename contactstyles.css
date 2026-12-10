@@ -54,7 +54,7 @@ body {
 }
 .contact
 {
-    text-decoration: wavy 1rem;
+    text-decoration: underline wavy .2rem;
     color: blue;
 }
 
@@ -108,6 +108,11 @@ body {
     .contact-contain {
         flex-direction: column;
         gap: 5rem;
+    }
+    .link-tree img
+    {
+        width: 5rem;
+        height: 5rem;
     }
 }
 

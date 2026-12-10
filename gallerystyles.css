@@ -1,9 +1,16 @@
+@font-face{
+    font-family: "Manga Speak Bold";
+    src: url("fonts/manga_speak_bold.ttf") format("truetype"); 
+    font-weight: normal;
+    font-style: normal;
+}
+
+
 body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-    margin: 0 auto;
 
 }
 
@@ -12,7 +19,6 @@ body {
     position: relative;
     border: 0.25rem solid black;
     display: flex;
-    flex-direction: row;
     justify-content: center;
     align-items: center;
     width: fit-content;
@@ -21,14 +27,21 @@ body {
 
 }
 
+
 .nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
     justify-content: center;
     align-items: center;
+    font-size: 1.5rem;
+    font-family: "Manga Speak Bold";
 }
 
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+}
 .box {
     width: 20rem;
     height: 30rem;
@@ -137,7 +150,7 @@ h2 {
     width: 100%;
     height: 100%;
     min-width: 0%;
-    object-fit: contain;
+    object-fit: cover;
 }
 
 .slider-nav {
@@ -215,14 +228,16 @@ h2 {
     .navigation-contain {
         max-width: 24rem;
         flex-wrap: wrap;
+
     }
 
-    .nav-links {
+   .nav-links {
         padding: 0;
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
         gap: 1rem;
+        font-size: 1rem;
     }
 
     .insomniac-contain,
@@ -290,7 +305,7 @@ h2 {
         width: 18rem;
         height: 10rem;
     }
-
+  
     .slider-wrapper,
     .video-wrapper {
         width: 100%;

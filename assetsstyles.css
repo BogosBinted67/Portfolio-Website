@@ -1,11 +1,19 @@
-body
-{
+@font-face {
+    font-family: "Manga Speak Bold";
+    src: url("fonts/manga_speak_bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+
+body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-    
-    margin: 0 auto;
+
+
 
 }
 
@@ -14,21 +22,27 @@ body
     position: relative;
     border: 0.25rem solid black;
     display: flex;
-    flex: row;
     justify-content: center;
     align-items: center;
     width: fit-content;
     margin: 0 auto;
     padding: 1rem;
+
 }
+
 
 .nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
     justify-content: center;
     align-items: center;
-
+    font-size: 1.5rem;
+    font-family: "Manga Speak Bold";
+}
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
 }
 
 .asset {
@@ -37,11 +51,12 @@ body
     align-items: center;
     justify-content: center;
     margin: 0 auto;
-    width: 15rem;
+    width: 17rem;
     height: 10rem;
     border: 0.25rem solid black;
     background-color: rgb(255, 255, 255);
 }
+
 .video-contain {
     padding: 2rem;
     display: flex;
@@ -61,14 +76,16 @@ body
     border: 0.25rem solid black;
 
 }
+
 .video {
-   display: flex;
+    display: flex;
     aspect-ratio: 16/9;
     width: 100%;
-   /*  border-radius: 0.5rem; */
-   
+    /*  border-radius: 0.5rem; */
+
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
+
 .video iframe {
     flex: 1 0 100%;
     scroll-snap-align: start;
@@ -90,9 +107,20 @@ body
         flex-wrap: wrap;
         align-items: center;
     }
-     .video-contain {
+
+    .nav-links {
+        padding: 0;
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+        font-size: 1rem;
+    }
+
+    .video-contain {
         flex-direction: column;
     }
+
     .video-wrapper {
         max-width: 22rem;
         height: 20rem;

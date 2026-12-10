@@ -1,58 +1,64 @@
-@font-face{
+@font-face {
     font-family: "Manga Speak";
-    src: url("fonts/manga_speak.ttf") format("truetype"); 
-    font-weight: normal;
-    font-style: normal;
-}
-@font-face{
-    font-family: "Manga Speak Bold";
-    src: url("fonts/manga_speak_bold.ttf") format("truetype"); 
+    src: url("fonts/manga_speak.ttf") format("truetype");
     font-weight: normal;
     font-style: normal;
 }
 
-body
-{
+@font-face {
+    font-family: "Manga Speak Bold";
+    src: url("fonts/manga_speak_bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-    margin: 0 auto;
+
 
 }
-.navigation-contain
-{
+
+.navigation-contain {
     background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;
-    flex: row;
     justify-content: center;
     align-items: center;
     width: fit-content;
     margin: 0 auto;
     padding: 1rem;
+
 }
-.nav-links
-{
+
+
+.nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
     justify-content: center;
     align-items: center;
+    font-size: 1.5rem;
+    font-family: "Manga Speak Bold";
 }
-.bio-contain
-{
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+}
+.bio-contain {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 1rem;
     margin: 0 auto;
-    
+
 }
-.bio
-{
+
+.bio {
     display: flex;
     width: 20rem;
     height: 10rem;
@@ -64,9 +70,8 @@ body
 }
 
 
-p
-{
-    display:flex;
+p {
+    display: flex;
     align-items: center;
     justify-content: center;
     font-size: 90%;
@@ -75,7 +80,8 @@ p
     margin: 0 auto;
 
 }
-.thought{
+
+.thought {
     position: relative;
     left: 4.5rem;
     background-color: rgb(177, 241, 250);
@@ -85,8 +91,8 @@ p
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 
 }
-.thought-2
-{
+
+.thought-2 {
     position: relative;
     left: 3rem;
     background-color: rgb(177, 241, 250);
@@ -95,8 +101,8 @@ p
     border-radius: 3rem;
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
-.thought-3
-{
+
+.thought-3 {
     left: 2rem;
     position: relative;
     background-color: rgb(177, 241, 250);
@@ -105,48 +111,47 @@ p
     border-radius: 3rem;
     box-shadow: 0 1.5rem 3rem -0.75rem hsla(0, 0%, 0%, .5);
 }
-.self-insert
-{
-   display: flex;
-   flex-direction: column;
-   justify-content: center;
+
+.self-insert {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 
     max-width: 48rem;
     height: 40rem;
-    aspect-ratio: 16/9;
     margin: 0 auto;
 }
-.self-insert img
-{
-    
+
+.self-insert img {
+
     width: 100%;
     height: 100%;
-    min-width: 0%;
+    aspect-ratio: 16/9;
     object-fit: cover;
 }
+
 @media only screen and (max-width: 768px) {
 
     .navigation-contain {
         max-width: 24rem;
         flex-wrap: wrap;
-        align-items: center;
     }
 
-
-    .nav-links {
+     .nav-links {
         padding: 0;
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
         gap: 1rem;
+        font-size: 1rem;
     }
-    .bio
-    {
+
+    .bio {
         width: 15rem;
         height: 10rem;
     }
-    .self-insert
-    {
+
+    .self-insert {
         width: auto;
         height: auto;
 
@@ -154,15 +159,14 @@ p
 }
 
 @media only screen and (max-width: 320px) {
-    .bio
-    {
+    .bio {
         width: 15rem;
         height: 10rem;
     }
-    .self-insert
-    {
+
+   /*  .self-insert {
         width: 20rem;
         height: auto;
 
-    }
+    } */
 }

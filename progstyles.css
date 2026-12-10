@@ -1,12 +1,19 @@
-body
-{
+@font-face {
+    font-family: "Manga Speak Bold";
+    src: url("fonts/manga_speak_bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-    margin: 0 auto;
+  
 
 }
+
 .navigation-contain {
     background-color: rgb(255, 255, 255);
     position: relative;
@@ -23,18 +30,26 @@ body
 .nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    gap: 1rem;
     justify-content: center;
     align-items: center;
+    font-size: 1.5rem;
+    font-family: "Manga Speak Bold";
+
 }
 
-.project-contain
-{
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
+
+}
+
+.project-contain {
     padding: 2rem;
 }
-.project-1 ,
-.project-2 
-{
+
+.project-1,
+.project-2 {
     padding: 2rem;
     display: flex;
     flex-direction: column;
@@ -49,12 +64,12 @@ body
 
 .project-1 p,
 .project-2 p {
-    
+
     font-size: 110%;
     line-height: 1.5;
     width: 22rem;
     height: 10rem;
-    
+
     padding: 1rem;
 }
 
@@ -71,7 +86,7 @@ body
     .navigation-contain {
         max-width: 24rem;
         flex-wrap: wrap;
-        align-items: center;
+        
     }
 
     .nav-links {
@@ -80,6 +95,7 @@ body
         flex-direction: row;
         flex-wrap: wrap;
         gap: 1rem;
+        font-size: 1rem;
     }
 
     .project-1,
@@ -92,12 +108,13 @@ body
 
     .project-1 p,
     .project-2 p {
-        
+
         width: 11rem;
         height: 5rem;
+        padding:0;
     }
 
-   .p1-link,
+    .p1-link,
     .p2-link {
 
         padding-left: 0%;
@@ -106,6 +123,4 @@ body
     }
 }
 
-@media only screen and (max-width: 320px) {
-  
-}
+@media only screen and (max-width: 320px) {}

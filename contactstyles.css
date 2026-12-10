@@ -1,36 +1,48 @@
-body
-{
+@font-face {
+    font-family: "Manga Speak Bold";
+    src: url("fonts/manga_speak_bold.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
 
     height: 100vh;
     background-image: url(images/textboxBG.svg);
     background-size: 10%;
-    
-    margin: 0 auto;
+
 
 }
+
 .navigation-contain {
     background-color: rgb(255, 255, 255);
     position: relative;
     border: 0.25rem solid black;
     display: flex;
-    flex: row;
     justify-content: center;
     align-items: center;
     width: fit-content;
     margin: 0 auto;
     padding: 1rem;
+
 }
+
 
 .nav-links {
     list-style-type: none;
     display: flex;
-    gap: 5rem;
+    gap: 2rem;
     justify-content: center;
     align-items: center;
-
+    font-size: 1.5rem;
+    font-family: "Manga Speak Bold";
+}
+.nav-links a {
+    text-decoration: none;
+    color: inherit;
 }
 
-.contact {
+.contact-contain {
     padding: 5rem;
     display: flex;
     flex-direction: row;
@@ -38,7 +50,12 @@ body
     align-items: center;
     gap: 20rem;
     margin: 0 auto;
-    
+
+}
+.contact
+{
+    text-decoration: wavy 1rem;
+    color: blue;
 }
 
 .email-form {
@@ -54,7 +71,7 @@ body
     justify-content: center;
     align-items: center;
     flex-direction: column;
-    
+
     row-gap: 1rem;
 }
 
@@ -65,10 +82,10 @@ body
     padding: 0;
     row-gap: 1rem;
 }
-#ln-icon
-{
+
+#ln-icon {
     background-color: white;
-     border-radius: 10%;
+    border-radius: 10%;
 }
 
 @media only screen and (max-width: 768px) {
@@ -79,15 +96,16 @@ body
         align-items: center;
     }
 
-    .nav-links {
+     .nav-links {
         padding: 0;
         display: flex;
         flex-direction: row;
         flex-wrap: wrap;
         gap: 1rem;
+        font-size: 1rem;
     }
 
-    .contact {
+    .contact-contain {
         flex-direction: column;
         gap: 5rem;
     }

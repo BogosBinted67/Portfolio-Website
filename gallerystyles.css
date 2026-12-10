@@ -42,6 +42,11 @@ body {
     text-decoration: none;
     color: inherit;
 }
+.gallery
+{
+    text-decoration: underline wavy .2rem;
+    color: blue;
+}
 .box {
     width: 20rem;
     height: 30rem;

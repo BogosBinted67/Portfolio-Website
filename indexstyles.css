@@ -41,6 +41,11 @@ body {
     color: inherit;
 }
 
+.home
+{
+    text-decoration: underline wavy .2rem;
+    color: blue;
+}
 
 .highlight-contain {
     padding: 2rem;
